@@ -1,0 +1,11 @@
+=== RESUMO DE GASTOS DO MÊS ===
+
+Total gasto: R$ 1037.75
+
+Por categoria:
+  Lazer: R$ 546.85
+  Estudo: R$ 312.50
+  Alimentacao: R$ 128.00
+  Transporte: R$ 50.40
+
+Dia com mais gastos: 2026-31-03 (R$ 1037.75)
